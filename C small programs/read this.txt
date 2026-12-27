@@ -1,0 +1,2 @@
+# don't forget to use 
+# gcc <filename.c> -o <output path> 
